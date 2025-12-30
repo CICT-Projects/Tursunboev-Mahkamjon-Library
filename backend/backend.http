@@ -1,0 +1,57 @@
+@baseUrl = https://localhost:5000/api
+
+### Get all books
+GET {{baseUrl}}/books
+Accept: application/json
+
+###
+
+### Get book by ID
+GET {{baseUrl}}/books/1
+Accept: application/json
+
+###
+
+### Create new book
+POST {{baseUrl}}/books
+Content-Type: application/json
+
+{
+  "title": "The Great Gatsby",
+  "year": 1925
+}
+
+###
+
+### Delete book
+DELETE {{baseUrl}}/books/1
+
+###
+
+### Get all authors
+GET {{baseUrl}}/authors
+Accept: application/json
+
+###
+
+### Get author by ID
+GET {{baseUrl}}/authors/1
+Accept: application/json
+
+###
+
+### Create new author
+POST {{baseUrl}}/authors
+Content-Type: application/json
+
+{
+  "name": "F. Scott Fitzgerald",
+  "country": "USA"
+}
+
+###
+
+### Delete author
+DELETE {{baseUrl}}/authors/1
+
+###
